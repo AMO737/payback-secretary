@@ -1,0 +1,21 @@
+flutter_native_splash:
+  # 背景色
+  color: "#0F172A"
+  
+  # 画像（中央に配置）
+  image: "assets/splash/splash_logo.png"
+  
+  # Android設定
+  android: true
+  android_12:
+    image: "assets/splash/splash_logo.png"
+    color: "#0F172A"
+    icon_background_color: "#0F172A"
+  
+  # iOS設定
+  ios: true
+  ios_content_mode: center
+  
+  # 画像のサイズ調整
+  fullscreen: true
+  dark_mode: false
